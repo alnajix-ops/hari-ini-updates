@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apk": "Hari-Ini-1.3.apk",
-  "sha256": "fce0975919f1d6a9ebb6aa0aeb996694dbe14ed5631e231d4a3cd05db4c709ca",
-  "notes": "Widget kini menunjukkan tugasan terdekat apabila hari ini kosong. Pilih tarikh tugasan dan lompat ke tarikh lain terus dari widget."
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apk": "Hari-Ini-1.4.apk",
+  "sha256": "a58d9a842e59f7fa17b8bf84232cd5b66162dcf35d40d8c9027083eac57cdc97",
+  "notes": "Paparan semua tugasan mengikut tarikh, butang Edit dan Padam, serta widget 4x4 lebih tinggi dengan ruang tetap untuk butang tambah."
 }
